@@ -1,0 +1,11 @@
+plt.figure(figsize=(12, 7))
+sns.lineplot(x='Jumlah Lagu', y='Waktu Iteratif (ms)', data=df, label='Algoritma Iteratif', marker='o')
+sns.lineplot(x='Jumlah Lagu', y='Waktu Rekursif (ms)', data=df, label='Algoritma Rekursif', marker='x')
+
+plt.title('Perbandingan Algoritma Iteratif dan Rekursif dalam Menghitung Total Waktu Mendengarkan Musik untuk Relaksasi')
+plt.xlabel('Jumlah Lagu yang Didengarkan')
+plt.ylabel('Total Waktu Komputasi (ms)')
+plt.grid(True, linestyle='--', alpha=0.7)
+plt.legend()
+plt.tight_layout()
+plt.show()
